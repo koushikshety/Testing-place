@@ -2352,6 +2352,18 @@
   },
   {
     "series": "Soul Land 2",
+    "episode": 79,
+    "title": "SL2079",
+    "servers": [
+      {
+        "name": "Odysee",
+        "type": "iframe",
+        "url": "https://odysee.com/$/embed/SL2079/57e72c601b8a5238a7391ca8b5955779bb3e76eb"
+      }
+    ]
+  },
+  {
+    "series": "Soul Land 2",
     "episode": 78,
     "title": "SL2078",
     "servers": [
